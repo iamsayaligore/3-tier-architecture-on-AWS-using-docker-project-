@@ -1,1 +1,0 @@
-# 3-tier-architecture-on-AWS-using-docker-project-
